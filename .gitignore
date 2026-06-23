@@ -4,6 +4,11 @@
 # Vercel deployment metadata
 .vercel
 
+# Workspace files
+.agents/
+.claude/
+.vscode/
+
 # Dependencies
 node_modules
 
