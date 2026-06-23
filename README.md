@@ -42,4 +42,4 @@ The project deploys automatically on Netlify and is now Vercel-ready.
 
 ### Vercel
 
-Add the GitHub repository to Vercel and deploy. The `vercel.json` config instructs Vercel to use `@vercel/static-build` and serve the built `dist/client` output.
+Add the GitHub repository to Vercel and deploy. The `vercel.ts` config instructs Vercel to use a static build for `dist/client` while routing all app requests through the SSR `api/index.js` function.
