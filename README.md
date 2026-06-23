@@ -35,4 +35,11 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Deployment
 
-The project deploys automatically on Netlify. Build command: `vite build`, publish directory: `dist/client`.
+The project deploys automatically on Netlify and is now Vercel-ready.
+
+- Build command: `npm run build`
+- Publish directory: `dist/client`
+
+### Vercel
+
+Add the GitHub repository to Vercel and deploy. The `vercel.json` config instructs Vercel to use `@vercel/static-build` and serve the built `dist/client` output.
