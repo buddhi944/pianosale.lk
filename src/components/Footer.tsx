@@ -84,7 +84,7 @@ export function Footer() {
                 <MessageCircle size={13} />
                 WhatsApp
               </a>
-              <a href="https://share.google/ZtmcgdxteKKQq8ATS" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/40 hover:text-[#f4a617] transition-colors text-sm">
+              <a href="https://share.google/jD07LcPycWTW1sv3M" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/40 hover:text-[#f4a617] transition-colors text-sm">
                 <MapPin size={13} />
                 Panadura, Sri Lanka
               </a>

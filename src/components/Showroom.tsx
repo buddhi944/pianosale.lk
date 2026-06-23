@@ -89,7 +89,7 @@ export function Showroom() {
                 </div>
               </a>
 
-              <a href="https://share.google/ZtmcgdxteKKQq8ATS" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group p-4 bg-[#111111] border border-white/[0.05] hover:border-[#f4a617]/20 transition-all duration-300">
+              <a href="https://share.google/jD07LcPycWTW1sv3M" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group p-4 bg-[#111111] border border-white/[0.05] hover:border-[#f4a617]/20 transition-all duration-300">
                 <div className="w-10 h-10 bg-[#f4a617]/10 border border-[#f4a617]/20 flex items-center justify-center shrink-0">
                   <MapPin size={16} className="text-[#f4a617]" />
                 </div>
@@ -102,7 +102,7 @@ export function Showroom() {
 
             <div className="flex flex-wrap gap-3">
               <a
-                href="https://share.google/ZtmcgdxteKKQq8ATS"
+                href="https://share.google/jD07LcPycWTW1sv3M"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary flex items-center gap-2 text-xs"
@@ -139,7 +139,7 @@ export function Showroom() {
                 title="Kyle & Kylie Pianoforte Location - Panadura, Sri Lanka"
               />
               <a
-                href="https://share.google/ZtmcgdxteKKQq8ATS"
+                href="https://share.google/jD07LcPycWTW1sv3M"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="absolute bottom-4 right-4 bg-[#f4a617] text-black text-xs font-bold px-3 py-2 flex items-center gap-1.5 hover:bg-[#ffd166] transition-colors"

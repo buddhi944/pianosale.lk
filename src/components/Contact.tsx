@@ -57,7 +57,7 @@ export function Contact() {
             <motion.a
               whileHover={{ scale: 1.05, y: -3 }}
               whileTap={{ scale: 0.97 }}
-              href="https://share.google/ZtmcgdxteKKQq8ATS"
+              href="https://share.google/jD07LcPycWTW1sv3M"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-ghost flex items-center gap-3 text-sm py-4 px-8"
@@ -72,7 +72,7 @@ export function Contact() {
             {[
               { icon: Phone, title: 'Call Us', value: '+94 71 866 1068', href: 'tel:+94718661068', color: '#b20305' },
               { icon: MessageCircle, title: 'WhatsApp', value: 'Chat with us directly', href: 'https://wa.me/94718661068', color: '#25D366' },
-              { icon: MapPin, title: 'Visit Us', value: 'Panadura, Sri Lanka', href: 'https://share.google/ZtmcgdxteKKQq8ATS', color: '#f4a617' },
+              { icon: MapPin, title: 'Visit Us', value: 'Panadura, Sri Lanka', href: 'https://share.google/jD07LcPycWTW1sv3M', color: '#f4a617' },
             ].map(({ icon: Icon, title, value, href, color }, i) => (
               <motion.a
                 key={title}

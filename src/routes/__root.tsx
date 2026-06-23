@@ -34,7 +34,7 @@ const structuredData = {
     "https://www.tiktok.com/@kyle.andkylie",
     "https://www.youtube.com/@Kyle.andkylie"
   ],
-  "hasMap": "https://share.google/ZtmcgdxteKKQq8ATS",
+  "hasMap": "https://share.google/jD07LcPycWTW1sv3M",
   "currenciesAccepted": "LKR",
   "keywords": "piano sri lanka, piano price sri lanka, piano sale sri lanka, yamaha piano sri lanka, kawai piano sri lanka, upright piano sri lanka, grand piano sri lanka, digital piano sri lanka, buy piano sri lanka, rent piano sri lanka, premium piano sri lanka, piano showroom sri lanka, used piano sri lanka, imported piano sri lanka, luxury piano sri lanka, piano shop panadura, piano rental sri lanka, piano delivery sri lanka, steinway piano sri lanka, acoustic piano sri lanka, baby grand piano sri lanka, concert grand piano sri lanka, keyboard piano sri lanka, electric piano sri lanka, piano lessons sri lanka, piano teacher sri lanka, piano tuning sri lanka, piano repair sri lanka, second hand piano sri lanka, new piano sri lanka"
 }
